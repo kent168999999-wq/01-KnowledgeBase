@@ -1,0 +1,27 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*secrets*
+*credential*
+*credentials*
+
+# Local tooling and generated files
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Local editor and OS metadata
+.idea/
+.vscode/
+*.swp
+*.swo
